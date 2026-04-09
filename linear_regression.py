@@ -28,7 +28,6 @@ def gradient_descent(x, y):
         if i % 30 == 0:
             loss = np.mean((y - y_pred) ** 2)
             print(f"Iter {i}: Loss={loss}, w1={w1}, w2={w2},b={b}")
-
     plt.scatter(x, y)
     plt.plot(x, w1 * x + w2 * x2 + w3 * x3 + b)
     plt.show()
